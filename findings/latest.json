@@ -1,13 +1,19 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x2ab78d30985c2dcd7867ba0096c055eedb98b732",
-   "name": "ANOXIA",
-   "reason": "label kuning",
-   "source": "mintradar"
+   "address": "0x88bf0b30d0a6ad4c9b808135db0fe739b5678790",
+   "label": "unverified",
+   "name": "0x88bf0b30d0a6ad4c9b808135db0fe739b5678790",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x8e8a9cbe9a09cdc8b825e05a3f5d2452a515dc8f",
+   "label": "unverified",
+   "name": "0x8e8a9cbe9a09cdc8b825e05a3f5d2452a515dc8f",
+   "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
