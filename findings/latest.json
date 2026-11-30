@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x9064c390f9343934435664a542caec45759db8f9",
-   "name": "AgentFly Genesis",
-   "reason": "label kuning",
-   "source": "mintradar"
+   "address": "0xdc54783b854a029f7e3a8e78c48b799d6a4cd3c8",
+   "label": "unverified",
+   "name": "0xdc54783b854a029f7e3a8e78c48b799d6a4cd3c8",
+   "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
