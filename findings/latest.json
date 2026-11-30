@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x46a8050e8eecd7b1705637bf3c68697db0e8b8dd",
-   "label": "unverified",
-   "name": "0x46a8050e8eecd7b1705637bf3c68697db0e8b8dd",
-   "source": "alpha_board"
+   "address": "0x9064c390f9343934435664a542caec45759db8f9",
+   "name": "AgentFly Genesis",
+   "reason": "label kuning",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
