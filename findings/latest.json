@@ -1,37 +1,6 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x491890db418a61c52758e8ad72aa523ca37ecf8b",
-   "label": "unverified",
-   "name": "0x491890db418a61c52758e8ad72aa523ca37ecf8b",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x63ce491a17d6f2e21bc7449be1c5810463b5c22e",
-   "label": "unverified",
-   "name": "0x63ce491a17d6f2e21bc7449be1c5810463b5c22e",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x8c5e94633fcdf7698c3f7ce0a5843b32d2b2ee41",
-   "label": "unverified",
-   "name": "0x8c5e94633fcdf7698c3f7ce0a5843b32d2b2ee41",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xceac579c98b8130b5aad34931b7a5aa965143db2",
-   "label": "unverified",
-   "name": "0xceac579c98b8130b5aad34931b7a5aa965143db2",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xf794f6abd11d01a9683cc272bf1c8f8aaadf5644",
-   "label": "unverified",
-   "name": "0xf794f6abd11d01a9683cc272bf1c8f8aaadf5644",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": []
 }
