@@ -1,25 +1,12 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x293fafc4d08cce6bf5b31366a7eb575debf2c2a5",
-   "label": "unverified",
-   "name": "0x293fafc4d08cce6bf5b31366a7eb575debf2c2a5",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x47529cf66091beb0e8e0f78d5635e367473d52d5",
-   "label": "unverified",
-   "name": "0x47529cf66091beb0e8e0f78d5635e367473d52d5",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0xe2da7343a8a845dab1e40b1eced2c42aa5547c09",
-   "name": "OG Balajis",
-   "reason": "label kuning",
+   "address": "0x41b4e1625c2ed8ba20972af4e4bb7cd5b25bebf5",
+   "name": "DeFi Lottery V8 Ticket",
+   "reason": "label merah",
    "source": "mintradar"
   }
  ]
