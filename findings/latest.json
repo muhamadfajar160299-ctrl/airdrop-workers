@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x41b4e1625c2ed8ba20972af4e4bb7cd5b25bebf5",
-   "name": "DeFi Lottery V8 Ticket",
-   "reason": "label merah",
-   "source": "mintradar"
+   "address": "0xfd9610ffffff0388056263a9ce079b1602fc774a",
+   "label": "unverified",
+   "name": "0xfd9610ffffff0388056263a9ce079b1602fc774a",
+   "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
