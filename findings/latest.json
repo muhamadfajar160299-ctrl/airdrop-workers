@@ -1,19 +1,19 @@
 {
  "errors": [
-  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
+  "mintradar index: curl exit 28: curl: (28) Operation timed out after 25002 milliseconds with 9848 bytes received"
  ],
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x071219fb5b183ff808b0f22f66d7152710da332d",
+   "address": "0x50120bca517ecd39134a64156e2f7bdc0ed7d72e",
    "label": "unverified",
-   "name": "0x071219fb5b183ff808b0f22f66d7152710da332d",
+   "name": "0x50120bca517ecd39134a64156e2f7bdc0ed7d72e",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x9b09a63282b650c0eddadfe92259cc57757a81c3",
+   "address": "0xd42890342929f9ee362a8de900b638bc10095346",
    "label": "unverified",
-   "name": "0x9b09a63282b650c0eddadfe92259cc57757a81c3",
+   "name": "0xd42890342929f9ee362a8de900b638bc10095346",
    "source": "alphapedia_en"
   }
  ],
