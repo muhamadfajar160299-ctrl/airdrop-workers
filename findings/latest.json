@@ -1,15 +1,13 @@
 {
- "errors": [
-  "mintradar index: curl exit 28: curl: (28) Operation timed out after 25000 milliseconds with 66548 bytes received"
- ],
+ "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x58794003008483d7f73a508145f2f353aed43c03",
-   "name": "Polka Agents",
-   "reason": "label merah",
+   "address": "0xe8e3fb7b2032acf6ab2527d2d5d352e45e284e0c",
+   "label": "unverified",
+   "name": "0xe8e3fb7b2032acf6ab2527d2d5d352e45e284e0c",
    "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
