@@ -3,9 +3,27 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xe8e3fb7b2032acf6ab2527d2d5d352e45e284e0c",
+   "address": "0x31791af928e4f5b0c2a96a565d6295475f29680f",
    "label": "unverified",
-   "name": "0xe8e3fb7b2032acf6ab2527d2d5d352e45e284e0c",
+   "name": "0x31791af928e4f5b0c2a96a565d6295475f29680f",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x86ce447b209dd742552828715a4a8c716d134f1f",
+   "label": "unverified",
+   "name": "0x86ce447b209dd742552828715a4a8c716d134f1f",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xc35d4b0dd0dff2f535f96e9b05a2494d6e111445",
+   "label": "unverified",
+   "name": "0xc35d4b0dd0dff2f535f96e9b05a2494d6e111445",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xeeb4e27bcf62e257920cb573eb8ca14392c62637",
+   "label": "unverified",
+   "name": "0xeeb4e27bcf62e257920cb573eb8ca14392c62637",
    "source": "alphapedia_en"
   }
  ],
