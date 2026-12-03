@@ -1,42 +1,17 @@
 {
  "errors": [],
- "new_green": [
-  {
-   "address": "0x86d4265fcadf32388952ee3ac79fecc354db3a2f",
-   "label": "hijau",
-   "name": "Agent GT",
-   "source": "mintradar"
-  }
- ],
+ "new_green": [],
  "new_unverified": [
   {
-   "address": "0x0e33c64a56f58bbcd61f42b9993c252ae87b9635",
+   "address": "0x2f31155afe1a4cd4dbf29f40f4397f1f82326acf",
    "label": "unverified",
-   "name": "0x0e33c64a56f58bbcd61f42b9993c252ae87b9635",
+   "name": "0x2f31155afe1a4cd4dbf29f40f4397f1f82326acf",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x34d96c8d2559ddf61d9d3674ab3949af6ea35335",
+   "address": "0xcb2ad0a9f7260fafe8249a976570286717b83017",
    "label": "unverified",
-   "name": "0x34d96c8d2559ddf61d9d3674ab3949af6ea35335",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xa91d946887a2a625a9e6dbb54e8bc28439d7ca49",
-   "label": "unverified",
-   "name": "0xa91d946887a2a625a9e6dbb54e8bc28439d7ca49",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a",
-   "label": "unverified",
-   "name": "0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xfcced686a336b07628238c3132af5f7f8b748b99",
-   "label": "unverified",
-   "name": "0xfcced686a336b07628238c3132af5f7f8b748b99",
+   "name": "0xcb2ad0a9f7260fafe8249a976570286717b83017",
    "source": "alphapedia_en"
   }
  ],
