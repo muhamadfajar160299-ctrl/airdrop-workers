@@ -1,19 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x2f31155afe1a4cd4dbf29f40f4397f1f82326acf",
-   "label": "unverified",
-   "name": "0x2f31155afe1a4cd4dbf29f40f4397f1f82326acf",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xcb2ad0a9f7260fafe8249a976570286717b83017",
-   "label": "unverified",
-   "name": "0xcb2ad0a9f7260fafe8249a976570286717b83017",
-   "source": "alphapedia_en"
+   "address": "0x3e1c356eb0d25eb4cbc2392f2bd8eefceeb28dfb",
+   "name": "AgenticPay Free NFT",
+   "reason": "label merah",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
