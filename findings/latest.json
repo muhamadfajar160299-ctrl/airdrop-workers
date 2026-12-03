@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x5badfb70c9ac4827641fa05240225e123a19737a",
+   "name": "ANTAGENT",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
