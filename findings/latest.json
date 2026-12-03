@@ -1,27 +1,26 @@
 {
- "errors": [
-  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
- ],
+ "errors": [],
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x1abd5118380709477e6073f2654e8a834782c5ab",
+   "address": "0xb647686b425653a229f5b0d91855e3bb92d45492",
    "label": "unverified",
-   "name": "0x1abd5118380709477e6073f2654e8a834782c5ab",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x77643d2afc2496aab18e2c6a38e32c9cb1beb497",
-   "label": "unverified",
-   "name": "0x77643d2afc2496aab18e2c6a38e32c9cb1beb497",
-   "source": "alpha_board"
-  },
-  {
-   "address": "0xd46313c4a48902108743ed74b5c700909dc7d35f",
-   "label": "unverified",
-   "name": "0xd46313c4a48902108743ed74b5c700909dc7d35f",
+   "name": "0xb647686b425653a229f5b0d91855e3bb92d45492",
    "source": "alpha_board"
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x3e68abd88885979188b97b19e8986552f10265d2",
+   "name": "Cosmopilot",
+   "reason": "label kuning",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x8d0a9c1d4bd7fc037f3119154f04e88abb432e9a",
+   "name": "Owlgorithm",
+   "reason": "label kuning",
+   "source": "alphapedia_en"
+  }
+ ]
 }
