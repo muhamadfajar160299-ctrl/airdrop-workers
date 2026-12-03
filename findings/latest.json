@@ -1,62 +1,44 @@
 {
  "errors": [],
- "new_green": [],
+ "new_green": [
+  {
+   "address": "0x86d4265fcadf32388952ee3ac79fecc354db3a2f",
+   "label": "hijau",
+   "name": "Agent GT",
+   "source": "mintradar"
+  }
+ ],
  "new_unverified": [
   {
-   "address": "0x0402839288dd2c02363547c1509ef7cf7584a75f",
+   "address": "0x0e33c64a56f58bbcd61f42b9993c252ae87b9635",
    "label": "unverified",
-   "name": "0x0402839288dd2c02363547c1509ef7cf7584a75f",
+   "name": "0x0e33c64a56f58bbcd61f42b9993c252ae87b9635",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x2d7d756271ec484ba2da651a6669f27a2d810a08",
+   "address": "0x34d96c8d2559ddf61d9d3674ab3949af6ea35335",
    "label": "unverified",
-   "name": "0x2d7d756271ec484ba2da651a6669f27a2d810a08",
+   "name": "0x34d96c8d2559ddf61d9d3674ab3949af6ea35335",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x4f3b65a5457c0261b3a838956de5ba6644a9440b",
+   "address": "0xa91d946887a2a625a9e6dbb54e8bc28439d7ca49",
    "label": "unverified",
-   "name": "0x4f3b65a5457c0261b3a838956de5ba6644a9440b",
+   "name": "0xa91d946887a2a625a9e6dbb54e8bc28439d7ca49",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x4fd0fc1ef46174698af9773b2faff37ffa649135",
+   "address": "0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a",
    "label": "unverified",
-   "name": "0x4fd0fc1ef46174698af9773b2faff37ffa649135",
+   "name": "0xd89e1ab3ee67130ae2419f33c8b8b82499e0f15a",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x9b5c0c4ce576bc7d067be67e34e4baf3ced6df61",
+   "address": "0xfcced686a336b07628238c3132af5f7f8b748b99",
    "label": "unverified",
-   "name": "0x9b5c0c4ce576bc7d067be67e34e4baf3ced6df61",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xad2533f7cfd653bc23dadff1c6238c8b0f3354f0",
-   "label": "unverified",
-   "name": "0xad2533f7cfd653bc23dadff1c6238c8b0f3354f0",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xd186a142e477fe26786cc68ae13fd5466d1a645a",
-   "label": "unverified",
-   "name": "0xd186a142e477fe26786cc68ae13fd5466d1a645a",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xe09ab25732b1e1fda7ad4d551eea0aac65ad0711",
-   "label": "unverified",
-   "name": "0xe09ab25732b1e1fda7ad4d551eea0aac65ad0711",
+   "name": "0xfcced686a336b07628238c3132af5f7f8b748b99",
    "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0xb51fa7040ff259beb577d539176ff08aa3e8a914",
-   "name": "\u7f8a\u5934 NFT",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
