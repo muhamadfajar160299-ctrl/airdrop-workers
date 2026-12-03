@@ -3,24 +3,11 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xb647686b425653a229f5b0d91855e3bb92d45492",
+   "address": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
    "label": "unverified",
-   "name": "0xb647686b425653a229f5b0d91855e3bb92d45492",
-   "source": "alpha_board"
+   "name": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
+   "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0x3e68abd88885979188b97b19e8986552f10265d2",
-   "name": "Cosmopilot",
-   "reason": "label kuning",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x8d0a9c1d4bd7fc037f3119154f04e88abb432e9a",
-   "name": "Owlgorithm",
-   "reason": "label kuning",
-   "source": "alphapedia_en"
-  }
- ]
+ "skipped": []
 }
