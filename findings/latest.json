@@ -1,17 +1,25 @@
 {
- "errors": [],
+ "errors": [
+  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
+ ],
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x8ae420973b52d31a3aef129f0f773f37af9a215c",
+   "address": "0x1abd5118380709477e6073f2654e8a834782c5ab",
    "label": "unverified",
-   "name": "0x8ae420973b52d31a3aef129f0f773f37af9a215c",
+   "name": "0x1abd5118380709477e6073f2654e8a834782c5ab",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x3dc5f5f9453d447a945ba3c763a369b8a0264b7e",
+   "address": "0x77643d2afc2496aab18e2c6a38e32c9cb1beb497",
    "label": "unverified",
-   "name": "0x3dc5f5f9453d447a945ba3c763a369b8a0264b7e",
+   "name": "0x77643d2afc2496aab18e2c6a38e32c9cb1beb497",
+   "source": "alpha_board"
+  },
+  {
+   "address": "0xd46313c4a48902108743ed74b5c700909dc7d35f",
+   "label": "unverified",
+   "name": "0xd46313c4a48902108743ed74b5c700909dc7d35f",
    "source": "alpha_board"
   }
  ],
