@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x3e1c356eb0d25eb4cbc2392f2bd8eefceeb28dfb",
-   "name": "AgenticPay Free NFT",
-   "reason": "label merah",
-   "source": "mintradar"
+   "address": "0xc62e9229eb84e4d17670ff6dbd10c1b72d686a3c",
+   "label": "unverified",
+   "name": "0xc62e9229eb84e4d17670ff6dbd10c1b72d686a3c",
+   "source": "agenticmint"
   }
- ]
+ ],
+ "skipped": []
 }
