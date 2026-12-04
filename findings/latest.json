@@ -1,8 +1,13 @@
 {
- "errors": [
-  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
- ],
+ "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0xd12144df3b39697e78d822d10dfba6e8a6459bee",
+   "name": "Souk Chests",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
