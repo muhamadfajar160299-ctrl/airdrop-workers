@@ -2,18 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0x8c08da5b84077ed4167f77bff8f799ee5a4afe21",
-   "name": "DragonEgg",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xeb6c977fc3f929eefa2e95db130c2c19523a3154",
-   "name": "DragonEgg",
-   "reason": "label kuning",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
