@@ -2,12 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0xd12144df3b39697e78d822d10dfba6e8a6459bee",
-   "name": "Souk Chests",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
