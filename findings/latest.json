@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+   "name": "AgentIdentity",
+   "reason": "label merah",
+   "source": "agenticmint"
+  }
+ ]
 }
