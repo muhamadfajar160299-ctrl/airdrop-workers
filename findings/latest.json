@@ -1,13 +1,11 @@
 {
- "errors": [
-  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
- ],
+ "errors": [],
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xd605e253cfac446b9137867fb9e8a5bad7146774",
+   "address": "0x39c786f3311b15721c6f3a86cb6c4d841ca9abcd",
    "label": "unverified",
-   "name": "0xd605e253cfac446b9137867fb9e8a5bad7146774",
+   "name": "0x39c786f3311b15721c6f3a86cb6c4d841ca9abcd",
    "source": "alphapedia_en"
   }
  ],
