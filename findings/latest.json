@@ -1,13 +1,13 @@
 {
  "errors": [],
- "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_green": [
   {
-   "address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-   "name": "AgentIdentity",
-   "reason": "label merah",
-   "source": "agenticmint"
+   "address": "0x310400e668b6ff8f987f85fcb6aef5c0fa78c2f2",
+   "label": "hijau",
+   "name": "CiDi Doudizhu Genesis Card",
+   "source": "mintradar"
   }
- ]
+ ],
+ "new_unverified": [],
+ "skipped": []
 }
