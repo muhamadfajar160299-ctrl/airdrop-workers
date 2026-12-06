@@ -1,13 +1,15 @@
 {
- "errors": [],
- "new_green": [
+ "errors": [
+  "agenticmint: curl exit 28: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
+ ],
+ "new_green": [],
+ "new_unverified": [
   {
-   "address": "0x310400e668b6ff8f987f85fcb6aef5c0fa78c2f2",
-   "label": "hijau",
-   "name": "CiDi Doudizhu Genesis Card",
-   "source": "mintradar"
+   "address": "0xd605e253cfac446b9137867fb9e8a5bad7146774",
+   "label": "unverified",
+   "name": "0xd605e253cfac446b9137867fb9e8a5bad7146774",
+   "source": "alphapedia_en"
   }
  ],
- "new_unverified": [],
  "skipped": []
 }
