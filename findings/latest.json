@@ -1,6 +1,20 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": []
+ "new_unverified": [
+  {
+   "address": "0x45ddfa80172a5554d958f0c48d4e809da1a4cb38",
+   "label": "unverified",
+   "name": "0x45ddfa80172a5554d958f0c48d4e809da1a4cb38",
+   "source": "agenticmint"
+  }
+ ],
+ "skipped": [
+  {
+   "address": "0x1d52da221c26193d707379c648d58049532e30e1",
+   "name": "\u8681\u5de2\u6218\u4e89 Gear",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
