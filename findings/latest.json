@@ -2,12 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0x47cc4ce396466e32f6d13fcf5a3efab0b5513455",
-   "name": "Agents Phunks",
-   "reason": "label merah",
-   "source": "alphapedia_en"
-  }
- ]
+ "skipped": []
 }
