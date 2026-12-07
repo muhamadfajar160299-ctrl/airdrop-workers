@@ -3,15 +3,15 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xac3b7ea9ae047b7c025dfe867dc2e05d8a5beb88",
+   "address": "0xa14b6f03db3f4aa6e7524d839cbaa3d9a6954c08",
    "label": "unverified",
-   "name": "0xac3b7ea9ae047b7c025dfe867dc2e05d8a5beb88",
+   "name": "0xa14b6f03db3f4aa6e7524d839cbaa3d9a6954c08",
    "source": "alphapedia_en"
   },
   {
-   "address": "0xdb7f492210b267a1558c8a752974d065350ecf93",
+   "address": "0xc9882def23bc42d53895b8361d0b1edc7570bc6a",
    "label": "unverified",
-   "name": "0xdb7f492210b267a1558c8a752974d065350ecf93",
+   "name": "0xc9882def23bc42d53895b8361d0b1edc7570bc6a",
    "source": "alphapedia_en"
   }
  ],
