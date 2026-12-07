@@ -1,6 +1,32 @@
 {
  "errors": [],
- "new_green": [],
- "new_unverified": [],
+ "new_green": [
+  {
+   "address": "0xe92a2e7685f99fd892bfb30b74cb8326fe581aec",
+   "label": "hijau",
+   "name": "Chrono Pulse Pass",
+   "source": "mintradar"
+  }
+ ],
+ "new_unverified": [
+  {
+   "address": "0x57b8f9defd874e084fb45b52c7b50ee3f0213e4b",
+   "label": "unverified",
+   "name": "0x57b8f9defd874e084fb45b52c7b50ee3f0213e4b",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x5d68d3d1d2f2abd2c33003e0c4bc83b50a0fdffd",
+   "label": "unverified",
+   "name": "0x5d68d3d1d2f2abd2c33003e0c4bc83b50a0fdffd",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
+   "label": "unverified",
+   "name": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": []
 }
