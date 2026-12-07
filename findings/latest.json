@@ -3,45 +3,21 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x0342158b68f376db662775ad7b036152e63a40f7",
+   "address": "0xfce96cae968384e14828418b1fb116c3956e78e6",
    "label": "unverified",
-   "name": "0x0342158b68f376db662775ad7b036152e63a40f7",
+   "name": "0xfce96cae968384e14828418b1fb116c3956e78e6",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x5db2dcd62910d2dc8369bcbed681275ea5b0faff",
+   "address": "0xd29e420116d8112f7c43eed506eb2d4185c7cb42",
    "label": "unverified",
-   "name": "0x5db2dcd62910d2dc8369bcbed681275ea5b0faff",
+   "name": "0xd29e420116d8112f7c43eed506eb2d4185c7cb42",
    "source": "alphapedia_en"
   },
   {
-   "address": "0x5f88784498c4cb8e7b0c38d72b9f04232672fd3e",
+   "address": "0xe47a269c2ff818bb3cec1a8befa498b6d6a4f3e6",
    "label": "unverified",
-   "name": "0x5f88784498c4cb8e7b0c38d72b9f04232672fd3e",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x9b3d97db71d3a447333110d42eb21fb9f6fc322d",
-   "label": "unverified",
-   "name": "0x9b3d97db71d3a447333110d42eb21fb9f6fc322d",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xa7fb79fde072eab06845b86a963bf65c698f7f24",
-   "label": "unverified",
-   "name": "0xa7fb79fde072eab06845b86a963bf65c698f7f24",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xaf830c06afa9da91058d99e4ed6d4520f4178e1c",
-   "label": "unverified",
-   "name": "0xaf830c06afa9da91058d99e4ed6d4520f4178e1c",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xe155d66c947713f47bd29ec660b57fe5b03a9d63",
-   "label": "unverified",
-   "name": "0xe155d66c947713f47bd29ec660b57fe5b03a9d63",
+   "name": "0xe47a269c2ff818bb3cec1a8befa498b6d6a4f3e6",
    "source": "alphapedia_en"
   }
  ],
