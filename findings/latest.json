@@ -1,5 +1,9 @@
 {
- "errors": [],
+ "errors": [
+  "alphapedia_en: curl exit 28: curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received",
+  "alphapedia_zh: HTTP 522 for https://boltbook.fun/alphapedia?lang=zh",
+  "alpha_board: HTTP 522 for https://boltbook.fun/b/alpha?topic=airdrop&lang=en"
+ ],
  "new_green": [],
  "new_unverified": [],
  "skipped": []
