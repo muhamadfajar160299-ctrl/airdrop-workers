@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x09e4facdd37db9aadb712c78a489876547eb49f0",
+   "name": "HEXA Cells",
+   "reason": "label kuning",
+   "source": "mintradar"
+  }
+ ]
 }
