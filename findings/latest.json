@@ -1,13 +1,6 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xedd7976bc24ce59fe4b8ee83707eafd62f9433c3",
-   "label": "unverified",
-   "name": "0xedd7976bc24ce59fe4b8ee83707eafd62f9433c3",
-   "source": "alpha_board"
-  }
- ],
+ "new_unverified": [],
  "skipped": []
 }
