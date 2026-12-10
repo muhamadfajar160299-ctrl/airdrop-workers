@@ -3,10 +3,10 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x0598075dc4d1c9484daa80c62313aad39fc77777",
+   "address": "0xfd960df58a45d22ce495c445629146bd7463a139",
    "label": "unverified",
-   "name": "0x0598075dc4d1c9484daa80c62313aad39fc77777",
-   "source": "alphapedia_en"
+   "name": "0xfd960df58a45d22ce495c445629146bd7463a139",
+   "source": "agenticmint"
   }
  ],
  "skipped": []
