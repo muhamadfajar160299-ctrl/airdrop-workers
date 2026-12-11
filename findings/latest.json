@@ -1,20 +1,6 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xab3849abb81e633ae1af6c72c47d2140bce9bd6d",
-   "label": "unverified",
-   "name": "0xab3849abb81e633ae1af6c72c47d2140bce9bd6d",
-   "source": "alphapedia_zh"
-  }
- ],
- "skipped": [
-  {
-   "address": "0xa50473f757dc00e8a6c6d1fd3291087199687199",
-   "name": "OpenSea x BNB Punks",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "new_unverified": [],
+ "skipped": []
 }
