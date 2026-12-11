@@ -3,16 +3,16 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x2e43febb797bec0a4d262f2c13d10fa425c22116",
+   "address": "0xab3849abb81e633ae1af6c72c47d2140bce9bd6d",
    "label": "unverified",
-   "name": "0x2e43febb797bec0a4d262f2c13d10fa425c22116",
-   "source": "alphapedia_en"
+   "name": "0xab3849abb81e633ae1af6c72c47d2140bce9bd6d",
+   "source": "alphapedia_zh"
   }
  ],
  "skipped": [
   {
-   "address": "0x47e3a6732d0cae22e25cba6ac2e632ad75e3b31e",
-   "name": "BNB Golden Eggs tickets",
+   "address": "0xa50473f757dc00e8a6c6d1fd3291087199687199",
+   "name": "OpenSea x BNB Punks",
    "reason": "label merah",
    "source": "mintradar"
   }
