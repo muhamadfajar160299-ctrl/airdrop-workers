@@ -2,5 +2,24 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x5e57895a3c35adeec356c66f3d89d2b93a789440",
+   "name": "BNB Golden Eggs ticket PLATINUM",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x4924a9caf47c7c4e668ffd1e449773efee0ae97d",
+   "name": "Onchain BNB",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x8c758ab05b116290682be0628f621c425742f9f5",
+   "name": "GEODE",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
