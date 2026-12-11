@@ -1,23 +1,30 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x3643a907f875fa9b740e1c0747e91b5aa5222ab8",
+   "label": "unverified",
+   "name": "0x3643a907f875fa9b740e1c0747e91b5aa5222ab8",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0x7b7d8fd91453d8fc6580a28e4f9f2a29d029b5b3",
-   "name": "BNB PUNKS",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xf4bb83449772a44662329c1e8746ff6f23b60bb6",
-   "name": "BNB GLORY PASS",
+   "address": "0x12d3bd3b331c6c8985b635ad9729289969b667f7",
+   "name": "Chainworks: OpenSea x BNB Chain",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x210f46b9ad494a31d106a7f4da6266a1bc91539e",
-   "name": "Queen Medusa",
+   "address": "0x0a2f2e6bec52a19beeb3a029c0cea3182815cde8",
+   "name": "BNB Punks",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xf50fe2b8138a1c1a7ced6c7644b2d46f2a33bbec",
+   "name": "BNBSHIBA",
    "reason": "label merah",
    "source": "mintradar"
   }
