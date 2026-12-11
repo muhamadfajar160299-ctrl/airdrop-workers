@@ -3,10 +3,22 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xa14b47812f0d6e8e900be016044afa2f9ee67c9f",
+   "address": "0x505c7994b32fc2a45203dfd5a8f63a82d43bb37a",
    "label": "unverified",
-   "name": "0xa14b47812f0d6e8e900be016044afa2f9ee67c9f",
+   "name": "0x505c7994b32fc2a45203dfd5a8f63a82d43bb37a",
    "source": "alphapedia_en"
+  },
+  {
+   "address": "0x1e7bd1ceac95668df317f9f7d1e81fcd3aa8bcda",
+   "label": "unverified",
+   "name": "0x1e7bd1ceac95668df317f9f7d1e81fcd3aa8bcda",
+   "source": "alphapedia_zh"
+  },
+  {
+   "address": "0xa3f0ad74e5423aebfd80d3ef4346578335a9a72a",
+   "label": "unverified",
+   "name": "0xa3f0ad74e5423aebfd80d3ef4346578335a9a72a",
+   "source": "alphapedia_zh"
   }
  ],
  "skipped": []
