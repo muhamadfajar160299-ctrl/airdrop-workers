@@ -1,19 +1,25 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x00005ea00ac477b1030ce78506496e8c2de24bf5",
-   "label": "unverified",
-   "name": "0x00005ea00ac477b1030ce78506496e8c2de24bf5",
-   "source": "alphapedia_en"
+   "address": "0x7b7d8fd91453d8fc6580a28e4f9f2a29d029b5b3",
+   "name": "BNB PUNKS",
+   "reason": "label kuning",
+   "source": "mintradar"
   },
   {
-   "address": "0x54683e1ebcec68a60ad702082ac68338cf8949fa",
-   "label": "unverified",
-   "name": "0x54683e1ebcec68a60ad702082ac68338cf8949fa",
-   "source": "alphapedia_en"
+   "address": "0xf4bb83449772a44662329c1e8746ff6f23b60bb6",
+   "name": "BNB GLORY PASS",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x210f46b9ad494a31d106a7f4da6266a1bc91539e",
+   "name": "Queen Medusa",
+   "reason": "label merah",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
