@@ -1,23 +1,36 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x278c69e1cb6871a7d9da41026453859ea8fd3187",
+   "label": "unverified",
+   "name": "0x278c69e1cb6871a7d9da41026453859ea8fd3187",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x8a45fea36d22c87945d636420fd79db1a10c7777",
+   "label": "unverified",
+   "name": "0x8a45fea36d22c87945d636420fd79db1a10c7777",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x950e28bc52ee5b202a543c797930089418a3f103",
+   "label": "unverified",
+   "name": "0x950e28bc52ee5b202a543c797930089418a3f103",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xbe6352376026a7ed6bfc3854e99cd90415bacffe",
+   "label": "unverified",
+   "name": "0xbe6352376026a7ed6bfc3854e99cd90415bacffe",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0x5e57895a3c35adeec356c66f3d89d2b93a789440",
-   "name": "BNB Golden Eggs ticket PLATINUM",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x4924a9caf47c7c4e668ffd1e449773efee0ae97d",
-   "name": "Onchain BNB",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x8c758ab05b116290682be0628f621c425742f9f5",
-   "name": "GEODE",
+   "address": "0xcbe1533a3de0065d5c775b23ab8bb361b114433c",
+   "name": "BNB CATINU",
    "reason": "label merah",
    "source": "mintradar"
   }
