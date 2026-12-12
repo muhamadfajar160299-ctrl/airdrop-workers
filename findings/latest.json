@@ -1,23 +1,42 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x0dfef76fbadbf016c85866875104668d7c93f737",
+   "label": "unverified",
+   "name": "0x0dfef76fbadbf016c85866875104668d7c93f737",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x880e39d578eb561375e7e2395668540ff1193173",
+   "label": "unverified",
+   "name": "0x880e39d578eb561375e7e2395668540ff1193173",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xb54d01e02fdaaaf179fc3ee69b65bc5a92391632",
+   "label": "unverified",
+   "name": "0xb54d01e02fdaaaf179fc3ee69b65bc5a92391632",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0x8fcdc07e28aecf3e15993319dbc9d98781c1be5f",
-   "name": "Bitardio",
+   "address": "0xcd296a3b756c375d88cdbcbc2d7dc49fa88a9abd",
+   "name": "Pixel Squirrels",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x9c1fb0bca2eb17a3c5211c31b8f99224ca624d0a",
-   "name": " #F0B90B",
+   "address": "0xe53bed3d856b98219bef4bb1848a7ca664a25005",
+   "name": "Scorch",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xc3ff3e0af0af59e3b16536ce9e0c10b89c436e74",
-   "name": "UGLBNB",
+   "address": "0x406426fb0de1d61c592717d21e0a64372162fb80",
+   "name": "Yellow Sailors",
    "reason": "label merah",
    "source": "mintradar"
   }
