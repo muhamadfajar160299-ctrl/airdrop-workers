@@ -4,32 +4,56 @@
  "new_unverified": [],
  "skipped": [
   {
-   "address": "0xbe4914a44eeb5d8a13a5790dcfdacb0e6e266e6c",
-   "name": "Zolk",
+   "address": "0xa521ed824fd580580d959ed1edc9a5a5f5e68bd6",
+   "name": "Jpegz Chimps",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x98addb7a7b01c36129bd9e658e1304bcde69e9c0",
-   "name": "BNB MACHINES",
+   "address": "0x8164bd45eda49430e223c9e9a2be55b111f37419",
+   "name": "Starry Club",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x6a29cb2b2d3dfec567936a02be2deecdc759ca10",
-   "name": "zkDTVM ",
+   "address": "0xb749e7e85574346e75c908e799c3f2ed89b38b90",
+   "name": "GHOST HIVE BNB",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xe90cdf8305d9c2b14cb35526789bd45fc7ef2375",
-   "name": "Lucky Dragon",
+   "address": "0x4650036100f2abfdc1f335559864878df588f313",
+   "name": "MORNING WARMUP",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x4cda6c45076f51f1b91af12e6e7587eefba49e2e",
-   "name": "Bsc Monsters",
+   "address": "0xa465bb63dacd22499b8d72b58c145cb287eadce4",
+   "name": "RETRO SIXTIES",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x2620684537aa766b6a794ac35a5b60b59666198f",
+   "name": "TEMU CATS4",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x862afcb427e0d430ede06f2f7c082d8ae00f11a2",
+   "name": "RUSTIC RAILS",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x460d55f1059c6cfb9e085ecba08cd424d05dfbf3",
+   "name": "nyro BNB",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x8455eb052eb5b5da9546b8fb4c397ed2f6d70d15",
+   "name": "CELLBLOCK",
    "reason": "label merah",
    "source": "mintradar"
   }
