@@ -4,32 +4,104 @@
  "new_unverified": [],
  "skipped": [
   {
-   "address": "0x897800dc52e34a18f3b6db76b37f6f6aaa9b6c3a",
-   "name": "TRAILER BOTS",
+   "address": "0xb73aaeb0029b56ff933cc9b0dfa7ea94e724128d",
+   "name": "Binance Teddies",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xa5fc90afa607f6ab4d06c6e1cf4a212d13308ae1",
-   "name": "COSMIC RICE",
+   "address": "0x01d0ca1877262d7a34f1e443af51a75744c198a5",
+   "name": "ASCEND",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x4d43562159de8e9edc4c7529938215bb336e32a3",
-   "name": "AURAIDOL",
+   "address": "0x9a4e5522c24fccc37371ccef0844f801bf54bcd1",
+   "name": "Virtual Agents",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x81415b7cff909442bc6801ecb9a11e18a3f4a0b6",
-   "name": "Bitardio",
+   "address": "0xa9ea28ef8826ee39caf0745256934c933c562ba5",
+   "name": "CRYPT CRYPT",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x13aa2a774f38c13517968eeb323272ff4ec2b03d",
-   "name": "Pixel Seals",
+   "address": "0x377ba4efb46009d918ba451c272c9c014eef078a",
+   "name": "Floating Island ",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x06670dd4a8668b5e02b56478a62c9694bb4518d8",
+   "name": "BLOCK PASS",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x2334df28876e3fb41b5f2987715dda326c253ae8",
+   "name": "PixelWills",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xf794acb64876fa4e4a1bd8169da258ccdbe9f04e",
+   "name": "CATINUMEME",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x2764a9790a59b9a4a708c949de22aaa502e231f8",
+   "name": "WAIFU FORGE",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x2c15618b04465a33b9f82e383a89d40ce9343fda",
+   "name": "DUSTY CORRAL",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x5e6f3a0fba4602cdb258d2b65ceb4cde649e1c0f",
+   "name": "Biape",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xaabcdda4114cd1bab2de875673744031cd06cee2",
+   "name": "Chain Minners ",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x53c5999d55fae2fcbe4591a28c3b65f2b7a3b0ab",
+   "name": "VOYAGERKEY",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x6d9ddb7d50252087c85455431323ba076b737001",
+   "name": "Part  of life by blue jeans",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xe7a0040be7eb6209ae85f1a28db5d8c086732cef",
+   "name": "BinanceApe",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x648ec8a1d5e062c2717387f4dd4ec1c6e74faec8",
+   "name": "ASTRAL CORVIDS",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xceb16b95ba452faf8c83d3bd74dc574154cf9c85",
+   "name": "METASCHOLARS",
    "reason": "label merah",
    "source": "mintradar"
   }
