@@ -1,42 +1,17 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x0dfef76fbadbf016c85866875104668d7c93f737",
-   "label": "unverified",
-   "name": "0x0dfef76fbadbf016c85866875104668d7c93f737",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x880e39d578eb561375e7e2395668540ff1193173",
-   "label": "unverified",
-   "name": "0x880e39d578eb561375e7e2395668540ff1193173",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xb54d01e02fdaaaf179fc3ee69b65bc5a92391632",
-   "label": "unverified",
-   "name": "0xb54d01e02fdaaaf179fc3ee69b65bc5a92391632",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0xcd296a3b756c375d88cdbcbc2d7dc49fa88a9abd",
-   "name": "Pixel Squirrels",
+   "address": "0xd9ea16d3aa03f1694ac383abeefcd9157b28755b",
+   "name": "Flora Celestia",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xe53bed3d856b98219bef4bb1848a7ca664a25005",
-   "name": "Scorch",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x406426fb0de1d61c592717d21e0a64372162fb80",
-   "name": "Yellow Sailors",
+   "address": "0x750178cfe642e107b83f877052f47f6e3311889d",
+   "name": "WORKDOG CLUB",
    "reason": "label merah",
    "source": "mintradar"
   }
