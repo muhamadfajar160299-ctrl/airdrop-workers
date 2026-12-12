@@ -4,20 +4,8 @@
  "new_unverified": [],
  "skipped": [
   {
-   "address": "0xd9c84442ddea131f4dfdb25dfb63cb01bedc0509",
-   "name": "Astral Atlas",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x40c2be400f3269a72ac277e9f7a7bb0727338fc1",
-   "name": "CETSon",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x988af947008b778751c2a306fe6795452a68127d",
-   "name": "Testing ",
+   "address": "0xee41bf0a8747923fb0b9a48ab99920815b1b6d62",
+   "name": "Tiera Agent Pass",
    "reason": "label merah",
    "source": "mintradar"
   }
