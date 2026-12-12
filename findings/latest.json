@@ -1,6 +1,32 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": []
+ "new_unverified": [
+  {
+   "address": "0x4932faf24663e003d828900f280dbf98e7d61420",
+   "label": "unverified",
+   "name": "0x4932faf24663e003d828900f280dbf98e7d61420",
+   "source": "alpha_board"
+  }
+ ],
+ "skipped": [
+  {
+   "address": "0x1f064b80a5a4c159908be6d5a5201fa0cd4ec480",
+   "name": "Onchain BNB Punks",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x6c5ae291c26c20ba45d86509ed115bebef807ea6",
+   "name": "BNB Identity Card",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xbb633a2a68365a2286f67c1ecdc7ba2eca726c8e",
+   "name": "Glazier Archers",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
