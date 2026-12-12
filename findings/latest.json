@@ -1,42 +1,29 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xa31525f959ac196b476f4fad4937cf54aedf9bcf",
-   "label": "unverified",
-   "name": "0xa31525f959ac196b476f4fad4937cf54aedf9bcf",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x96ccb61fd3c5a22464df2458510ce3ebb1b630a2",
-   "name": "FOB90B",
+   "address": "0xcb98b20559d765eaf1bca2b464271ec649d65bac",
+   "name": "BNB Punks: Genesis Cipher",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xb71574370ec5fab40b3549d6f92574f0a02c8ed0",
-   "name": "BNB Apes Yacht Club",
+   "address": "0xa39f4bd4db20d1d5694ff5b2af3ed7855654f2a2",
+   "name": "BNB Yellow",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xbb9154776b1c325d1550bb567580b9fa5b85c4e7",
-   "name": "ZIMAX",
+   "address": "0x9cb8dd2d32790e5e633e3c9c6e3754032e5f857c",
+   "name": "BNB Bulls",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x9ca5927bdd593b0d2b00795f3906a939f805479d",
-   "name": "BIG N BLOCKY",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x04684da20710ec06d3334864986c19ddad174f49",
-   "name": "BNB Rocks",
+   "address": "0xeccca62072114da90a7e89c5315a16909b7c3abd",
+   "name": "Cheemss_",
    "reason": "label merah",
    "source": "mintradar"
   }
