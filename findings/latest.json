@@ -1,24 +1,23 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xa66c33cc6e82990ee4af397cd7c9543dadf62797",
-   "label": "unverified",
-   "name": "0xa66c33cc6e82990ee4af397cd7c9543dadf62797",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x28d85f2b4172f1b228ea7f236190a3267f89d32b",
-   "name": "BNBChaos ",
+   "address": "0x8fcdc07e28aecf3e15993319dbc9d98781c1be5f",
+   "name": "Bitardio",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x248e4771e409ffb0921aaf1c84e0ac748ae60410",
-   "name": "P4NDA",
+   "address": "0x9c1fb0bca2eb17a3c5211c31b8f99224ca624d0a",
+   "name": " #F0B90B",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xc3ff3e0af0af59e3b16536ce9e0c10b89c436e74",
+   "name": "UGLBNB",
    "reason": "label merah",
    "source": "mintradar"
   }
