@@ -2,30 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0xcb98b20559d765eaf1bca2b464271ec649d65bac",
-   "name": "BNB Punks: Genesis Cipher",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xa39f4bd4db20d1d5694ff5b2af3ed7855654f2a2",
-   "name": "BNB Yellow",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x9cb8dd2d32790e5e633e3c9c6e3754032e5f857c",
-   "name": "BNB Bulls",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xeccca62072114da90a7e89c5315a16909b7c3abd",
-   "name": "Cheemss_",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
