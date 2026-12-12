@@ -1,59 +1,36 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x273e9bef652902b68f27de28744e45b7625330b4",
+   "label": "unverified",
+   "name": "0x273e9bef652902b68f27de28744e45b7625330b4",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0xa521ed824fd580580d959ed1edc9a5a5f5e68bd6",
-   "name": "Jpegz Chimps",
+   "address": "0x772333fe29f7a335eb4e155b05aa1f832ef09fb8",
+   "name": "Testing testing",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x8164bd45eda49430e223c9e9a2be55b111f37419",
-   "name": "Starry Club",
+   "address": "0xbbbc518af35df7797501426e4f3d9d1ff81c0a78",
+   "name": "testing my bot",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xb749e7e85574346e75c908e799c3f2ed89b38b90",
-   "name": "GHOST HIVE BNB",
+   "address": "0x3a818b49aee17c1d12f17090bb07e508034e57df",
+   "name": "Shinobibears",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x4650036100f2abfdc1f335559864878df588f313",
-   "name": "MORNING WARMUP",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xa465bb63dacd22499b8d72b58c145cb287eadce4",
-   "name": "RETRO SIXTIES",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x2620684537aa766b6a794ac35a5b60b59666198f",
-   "name": "TEMU CATS4",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x862afcb427e0d430ede06f2f7c082d8ae00f11a2",
-   "name": "RUSTIC RAILS",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x460d55f1059c6cfb9e085ecba08cd424d05dfbf3",
-   "name": "nyro BNB",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x8455eb052eb5b5da9546b8fb4c397ed2f6d70d15",
-   "name": "CELLBLOCK",
+   "address": "0xb2a2bb8d392e79247b55bc7f6ea2e9bdae3c0425",
+   "name": "BNB Squads",
    "reason": "label merah",
    "source": "mintradar"
   }
