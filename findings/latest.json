@@ -4,50 +4,32 @@
  "new_unverified": [],
  "skipped": [
   {
-   "address": "0x3ef7629520b71aa1867250c02f9fd2923e3b58c1",
-   "name": "SHADOWOWLS",
+   "address": "0xbe4914a44eeb5d8a13a5790dcfdacb0e6e266e6c",
+   "name": "Zolk",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x82bb7af4303a1d6c78c34bc7e6d5d9757b5e046e",
-   "name": "\u725b\u6765BNB",
+   "address": "0x98addb7a7b01c36129bd9e658e1304bcde69e9c0",
+   "name": "BNB MACHINES",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xb38552d4b73469dccb3bf4f9da5038d19bd272c3",
-   "name": "VOIDFOLD",
+   "address": "0x6a29cb2b2d3dfec567936a02be2deecdc759ca10",
+   "name": "zkDTVM ",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x8c1900f1d56428ebde66c426f59425188d1fb2e6",
-   "name": "BNB BULLS",
+   "address": "0xe90cdf8305d9c2b14cb35526789bd45fc7ef2375",
+   "name": "Lucky Dragon",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xf7535e4cf588c663caafca7f882237c6c3a90df5",
-   "name": "CHAIN NOTES",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x29a11a3bf7a55e130916dc9640e40c998bebc3af",
-   "name": "Punk Cats",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x4195a4850964443d4cbc8771f51416d6e4c5750e",
-   "name": "COSMIC NOODLES",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x7c53964263b094fcf385cf83b412c20dd934a7cb",
-   "name": "Welcome BNB chain ",
+   "address": "0x4cda6c45076f51f1b91af12e6e7587eefba49e2e",
+   "name": "Bsc Monsters",
    "reason": "label merah",
    "source": "mintradar"
   }
