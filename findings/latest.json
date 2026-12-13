@@ -1,29 +1,18 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0xde100fc9292926897e1fc8dc0a81556654455f5c",
+   "label": "unverified",
+   "name": "0xde100fc9292926897e1fc8dc0a81556654455f5c",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0x360cc5c6e17f39913450983239b9b3ea0a378752",
-   "name": "F0B90B",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x6f8446342273a9730e1a3e5db8287e8d8f6c367d",
-   "name": "Symbiosis Laurel",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x9da828195c2fc25b79d692ef2a76523aa5456e76",
-   "name": "Teddies NFT",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xa941b75ad1453eedf03f82e9242f99bb0e050c22",
-   "name": "BNB Degens",
+   "address": "0x415db94ddd960e2fdfe3cacdb828abbae7fef982",
+   "name": "Chill Deers",
    "reason": "label merah",
    "source": "mintradar"
   }
