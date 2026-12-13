@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x08a13d23f91d60d25e66c85ac0ba4d1bed9e6c65",
+   "name": "Your ",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
