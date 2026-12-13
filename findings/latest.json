@@ -1,19 +1,31 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x525a1c90d4b313849280cf425f6d0755e81f0e93",
-   "label": "unverified",
-   "name": "0x525a1c90d4b313849280cf425f6d0755e81f0e93",
-   "source": "alpha_board"
+   "address": "0x2da524dede325875f81841a7abfabebfee01d579",
+   "name": "Penguin",
+   "reason": "label merah",
+   "source": "mintradar"
   },
   {
-   "address": "0x6384c8cb4f470feafe1cc06564ae0a40ceb6323e",
-   "label": "unverified",
-   "name": "0x6384c8cb4f470feafe1cc06564ae0a40ceb6323e",
-   "source": "alpha_board"
+   "address": "0x88146c2acff890066a6e24f07e5f1cba34fce51e",
+   "name": "BiBee",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x98215bb6c09e81cd1c68753bd2dcef82d46dbbb4",
+   "name": "Binanbhy",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x95c1926f2cdcfaf381f6bc9a1d84144f0271751a",
+   "name": "Sprout Heads",
+   "reason": "label merah",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
