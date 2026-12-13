@@ -1,32 +1,6 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x05c402a99f389d4508abec96e49934ccb150c909",
-   "label": "unverified",
-   "name": "0x05c402a99f389d4508abec96e49934ccb150c909",
-   "source": "alpha_board"
-  }
- ],
- "skipped": [
-  {
-   "address": "0x59144de622f1dbbdfeb50f7588f55ca1ae91d448",
-   "name": "BSChat",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x5ef0bd8cc03c6aa9677e5d92916b7ccb61283367",
-   "name": "F0B90B",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x6c2b1d87236141f0a42fb08def322247bf58de44",
-   "name": "F0B90B #",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "new_unverified": [],
+ "skipped": []
 }
