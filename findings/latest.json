@@ -1,23 +1,30 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x096758a839a363c68ce14c719813e9274308ffff",
+   "label": "unverified",
+   "name": "0x096758a839a363c68ce14c719813e9274308ffff",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0xc857d265e9a73309b9bb26aef21d233f395ff235",
-   "name": "BNBees",
+   "address": "0x0b526942a699a6bfe9ad8f5cda1cd40bfa774d07",
+   "name": "Nyro",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x926914c8819bf415d916bbe5c211a9fa38322a29",
-   "name": "Ordcraft",
+   "address": "0xa7567f71c65ae04ab6dfe1f1ec2430951042c46a",
+   "name": "Bitty Pels",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x88b03ba3d32516495211444eb837d56a4d6f6c18",
-   "name": "Wolfy Syndicate",
+   "address": "0x090c8a8044645eaed0a277977cac45d383478eff",
+   "name": "Pancake Squad NFT",
    "reason": "label merah",
    "source": "mintradar"
   }
