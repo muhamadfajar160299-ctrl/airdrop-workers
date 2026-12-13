@@ -1,19 +1,12 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xde100fc9292926897e1fc8dc0a81556654455f5c",
-   "label": "unverified",
-   "name": "0xde100fc9292926897e1fc8dc0a81556654455f5c",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x415db94ddd960e2fdfe3cacdb828abbae7fef982",
-   "name": "Chill Deers",
-   "reason": "label merah",
+   "address": "0x3cccafe54ad9915603d16f438648a31e55d2d784",
+   "name": "Chrome Circuit",
+   "reason": "label kuning",
    "source": "mintradar"
   }
  ]
