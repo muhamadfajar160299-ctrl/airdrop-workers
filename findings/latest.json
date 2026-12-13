@@ -3,34 +3,46 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "address": "0xa39660b43c3f797d4bbeab8df0e40d771565b8ce",
    "label": "unverified",
-   "name": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "name": "0xa39660b43c3f797d4bbeab8df0e40d771565b8ce",
    "source": "alphapedia_en"
   }
  ],
  "skipped": [
   {
-   "address": "0x983767595bdea548ddf5d66a6b1cd967ce95299d",
-   "name": "FOB90B BNB",
+   "address": "0xc6d3a6851e9c095edec607b144e7bf73c2321518",
+   "name": "WobbleNFT",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x8577ad7df57cfef5e32c359cfcbc72688664e108",
-   "name": "BinanceBee",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xa76fb82a08fa98720bd6c83d89114e86b8782319",
-   "name": "BULL PUNKS",
+   "address": "0xf8abb08649f4a1dff8e3013f21f0d73ca97d2b06",
+   "name": "Binance Teddies",
    "reason": "label kuning",
    "source": "mintradar"
   },
   {
-   "address": "0xb63f27f8f0854bbb4f5521e7241c06abdde0d4ac",
-   "name": "Golden Punks",
+   "address": "0x1445714cc5ea4ea8e2f8b87cd8c6fa73fc584046",
+   "name": "BNB Brokers",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x681fec00ac6e344edf08487ed9591e680ca870c9",
+   "name": "Nyro NFT",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x30c5676f6d2bf130b867d3d145a4a3b851f44eae",
+   "name": "F0B90B",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x669624ea6c198e1f1fc42c8dfd2edef3402c3edf",
+   "name": "PERPs BNB",
    "reason": "label merah",
    "source": "mintradar"
   }
