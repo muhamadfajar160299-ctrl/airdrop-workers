@@ -1,48 +1,23 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xa39660b43c3f797d4bbeab8df0e40d771565b8ce",
-   "label": "unverified",
-   "name": "0xa39660b43c3f797d4bbeab8df0e40d771565b8ce",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0xc6d3a6851e9c095edec607b144e7bf73c2321518",
-   "name": "WobbleNFT",
+   "address": "0xc857d265e9a73309b9bb26aef21d233f395ff235",
+   "name": "BNBees",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xf8abb08649f4a1dff8e3013f21f0d73ca97d2b06",
-   "name": "Binance Teddies",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x1445714cc5ea4ea8e2f8b87cd8c6fa73fc584046",
-   "name": "BNB Brokers",
+   "address": "0x926914c8819bf415d916bbe5c211a9fa38322a29",
+   "name": "Ordcraft",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x681fec00ac6e344edf08487ed9591e680ca870c9",
-   "name": "Nyro NFT",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x30c5676f6d2bf130b867d3d145a4a3b851f44eae",
-   "name": "F0B90B",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x669624ea6c198e1f1fc42c8dfd2edef3402c3edf",
-   "name": "PERPs BNB",
+   "address": "0x88b03ba3d32516495211444eb837d56a4d6f6c18",
+   "name": "Wolfy Syndicate",
    "reason": "label merah",
    "source": "mintradar"
   }
