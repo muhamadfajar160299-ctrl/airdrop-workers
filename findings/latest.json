@@ -1,29 +1,36 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "label": "unverified",
+   "name": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0x2da524dede325875f81841a7abfabebfee01d579",
-   "name": "Penguin",
+   "address": "0x983767595bdea548ddf5d66a6b1cd967ce95299d",
+   "name": "FOB90B BNB",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x88146c2acff890066a6e24f07e5f1cba34fce51e",
-   "name": "BiBee",
+   "address": "0x8577ad7df57cfef5e32c359cfcbc72688664e108",
+   "name": "BinanceBee",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0x98215bb6c09e81cd1c68753bd2dcef82d46dbbb4",
-   "name": "Binanbhy",
-   "reason": "label merah",
+   "address": "0xa76fb82a08fa98720bd6c83d89114e86b8782319",
+   "name": "BULL PUNKS",
+   "reason": "label kuning",
    "source": "mintradar"
   },
   {
-   "address": "0x95c1926f2cdcfaf381f6bc9a1d84144f0271751a",
-   "name": "Sprout Heads",
+   "address": "0xb63f27f8f0854bbb4f5521e7241c06abdde0d4ac",
+   "name": "Golden Punks",
    "reason": "label merah",
    "source": "mintradar"
   }
