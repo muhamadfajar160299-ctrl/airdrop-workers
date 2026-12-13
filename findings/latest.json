@@ -2,24 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0x75cdf49c161bb57813bd56efd56c49e44e56f015",
-   "name": "Big N Blocky",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xcf8a1185917d5b9e1e9eddee9cba9be9fd4669bc",
-   "name": "Bitardio",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x53f4419d73374fc556045af42da6169154fd6191",
-   "name": "Bunto Agent",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
