@@ -1,6 +1,19 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0x525a1c90d4b313849280cf425f6d0755e81f0e93",
+   "label": "unverified",
+   "name": "0x525a1c90d4b313849280cf425f6d0755e81f0e93",
+   "source": "alpha_board"
+  },
+  {
+   "address": "0x6384c8cb4f470feafe1cc06564ae0a40ceb6323e",
+   "label": "unverified",
+   "name": "0x6384c8cb4f470feafe1cc06564ae0a40ceb6323e",
+   "source": "alpha_board"
+  }
+ ],
  "skipped": []
 }
