@@ -2,12 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0x3cccafe54ad9915603d16f438648a31e55d2d784",
-   "name": "Chrome Circuit",
-   "reason": "label kuning",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
