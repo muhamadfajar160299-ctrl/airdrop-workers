@@ -1,19 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x762f5263d7a917050feb7cccab122ce81136a8eb",
-   "name": "Lucky Dragon",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xbee4966cf3d09c5274d73a113d2006cd68bcd9b7",
-   "name": "OpMind Answers",
-   "reason": "label merah",
-   "source": "mintradar"
+   "address": "0xe3b997158b6f83b2a1a73e35ccb8462e8993ffff",
+   "label": "unverified",
+   "name": "0xe3b997158b6f83b2a1a73e35ccb8462e8993ffff",
+   "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
