@@ -3,16 +3,16 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xc779c3e4c8b87b4ecac1b2308e4643e9021373fb",
+   "address": "0x4b65308e91eb9a345a6261ee1e209cf704656770",
    "label": "unverified",
-   "name": "0xc779c3e4c8b87b4ecac1b2308e4643e9021373fb",
+   "name": "0x4b65308e91eb9a345a6261ee1e209cf704656770",
    "source": "alphapedia_en"
   }
  ],
  "skipped": [
   {
-   "address": "0x66db44a7e88b1962c75df603b2c3b3704e7684f6",
-   "name": "TenMew Genesis",
+   "address": "0x8d63a2d5fe3b45dc81abd35c7c57945e72ea0ed9",
+   "name": "Agentic Network 404",
    "reason": "label merah",
    "source": "mintradar"
   }
