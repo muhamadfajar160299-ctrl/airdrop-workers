@@ -1,6 +1,20 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": []
+ "new_unverified": [
+  {
+   "address": "0xc779c3e4c8b87b4ecac1b2308e4643e9021373fb",
+   "label": "unverified",
+   "name": "0xc779c3e4c8b87b4ecac1b2308e4643e9021373fb",
+   "source": "alphapedia_en"
+  }
+ ],
+ "skipped": [
+  {
+   "address": "0x66db44a7e88b1962c75df603b2c3b3704e7684f6",
+   "name": "TenMew Genesis",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
