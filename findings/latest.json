@@ -1,18 +1,17 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x4b65308e91eb9a345a6261ee1e209cf704656770",
-   "label": "unverified",
-   "name": "0x4b65308e91eb9a345a6261ee1e209cf704656770",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x8d63a2d5fe3b45dc81abd35c7c57945e72ea0ed9",
-   "name": "Agentic Network 404",
+   "address": "0x6d0981fb436b0199c1dac878660c902e3734bb88",
+   "name": "Agentic Mining Claude",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xc7c3d428acbc3125c44fbccce1d2620cd67fd660",
+   "name": "Agentic404",
    "reason": "label merah",
    "source": "mintradar"
   }
