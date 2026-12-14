@@ -2,5 +2,18 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x762f5263d7a917050feb7cccab122ce81136a8eb",
+   "name": "Lucky Dragon",
+   "reason": "label kuning",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xbee4966cf3d09c5274d73a113d2006cd68bcd9b7",
+   "name": "OpMind Answers",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
