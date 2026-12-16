@@ -3,64 +3,34 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x05e601813d4f3d1cb384b1c4e3489205f4c214c2",
+   "address": "0xe5f4d3347acc359f82d2203286417b61c3e039d8",
    "label": "unverified",
-   "name": "0x05e601813d4f3d1cb384b1c4e3489205f4c214c2",
+   "name": "0xe5f4d3347acc359f82d2203286417b61c3e039d8",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x6e9123674de97ba2a3753b64727595938641d39d",
+   "label": "unverified",
+   "name": "0x6e9123674de97ba2a3753b64727595938641d39d",
    "source": "alpha_board"
+  },
+  {
+   "address": "0xee6cf056800817f26c2e0627ca3b45c67f703d93",
+   "label": "unverified",
+   "name": "0xee6cf056800817f26c2e0627ca3b45c67f703d93",
+   "source": "agenticmint"
   }
  ],
  "skipped": [
   {
-   "address": "0x9920320f0fc42f88ea5aa1a9cd8e62d396ecfed7",
-   "name": "Nutcrackers",
+   "address": "0x71b8f8160e528b520bd7c20b48647ad3102d8562",
+   "name": "Musgent",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xc0a7c3d3b7540157d91241ac2ce557ba7e42ac9a",
-   "name": "StonkBNB Broker ",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x0f565192618b0c253b20eaa427f6e21dd6ee9522",
-   "name": "Master",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xec97bc400c07b11ab0f1cec671aaed740873169c",
-   "name": "Behemoth NAND Entitlement",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xeb594702024698f5e1bd0327d292be1cdbb3dd69",
-   "name": "Rh+",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x52f9430b72445996f770723e6299d68aa53369bf",
-   "name": "anubis noir",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x51245068172cd10ae30db28c39784ba0307af33e",
-   "name": "Bored Smart Club",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xd22307db677290a16b327df90acd0457e26d68d6",
-   "name": "Secret Drop",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xa12edf220489701bd4de833da65084ccb1490951",
-   "name": "Airdrop",
+   "address": "0x138b48e177c5f6e892b49053486a63aa11233edc",
+   "name": "Binance Cobwebs",
    "reason": "label merah",
    "source": "mintradar"
   }
