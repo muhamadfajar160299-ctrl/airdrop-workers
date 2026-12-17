@@ -1,30 +1,35 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x5f5ba30dbb11293306c4766a69b317f73f3a14cc",
-   "label": "unverified",
-   "name": "0x5f5ba30dbb11293306c4766a69b317f73f3a14cc",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x8b5e566ba7c01ca857dc0031d9f1dd17799ca13a",
-   "label": "unverified",
-   "name": "0x8b5e566ba7c01ca857dc0031d9f1dd17799ca13a",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xf3043bbf63fe1b160a5f59b1888020a623ec3e93",
-   "label": "unverified",
-   "name": "0xf3043bbf63fe1b160a5f59b1888020a623ec3e93",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0xa9037d3144ed2bd48a7f52967f15093a0354ba77",
-   "name": "BNBGirls",
+   "address": "0xfa4935b67033d76114511ff6332aa3feb51b4621",
+   "name": "JAGENT Agent Avatar",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xe631df289901724558b7d11a86864f224416f705",
+   "name": "Infamous",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x577a673aebd83ab2d8a944cb468a1855721a84a7",
+   "name": "RUNE Cards",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xc073db643c30907ee1534468ad67d4b4b1557704",
+   "name": "Schrodinger Lab Chambers",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x10d9e6057965164d3f373510141683087d5cb0d3",
+   "name": "Obsidian Spire Club ",
    "reason": "label merah",
    "source": "mintradar"
   }
