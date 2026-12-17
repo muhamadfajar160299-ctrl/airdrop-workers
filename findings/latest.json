@@ -1,35 +1,24 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0xeafa0ba72c19d24577310f37d709203ed94a3d77",
+   "label": "unverified",
+   "name": "0xeafa0ba72c19d24577310f37d709203ed94a3d77",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": [
   {
-   "address": "0xfa4935b67033d76114511ff6332aa3feb51b4621",
-   "name": "JAGENT Agent Avatar",
+   "address": "0x0788d1651f504cdfc307f9bb320c2b65888701e4",
+   "name": "Kozmo Christmas",
    "reason": "label merah",
    "source": "mintradar"
   },
   {
-   "address": "0xe631df289901724558b7d11a86864f224416f705",
-   "name": "Infamous",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x577a673aebd83ab2d8a944cb468a1855721a84a7",
-   "name": "RUNE Cards",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xc073db643c30907ee1534468ad67d4b4b1557704",
-   "name": "Schrodinger Lab Chambers",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x10d9e6057965164d3f373510141683087d5cb0d3",
-   "name": "Obsidian Spire Club ",
+   "address": "0xfce39873f6bfc2116ae8d0d2d37170ffaa86138f",
+   "name": "Kozmo Christmas",
    "reason": "label merah",
    "source": "mintradar"
   }
