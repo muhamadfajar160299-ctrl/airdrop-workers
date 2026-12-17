@@ -3,24 +3,11 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xde2a9fd11997b10a2713b58629fdcefdae62ea28",
+   "address": "0x9ca1a3eea74829aa5011c56386b226db472d0f4f",
    "label": "unverified",
-   "name": "0xde2a9fd11997b10a2713b58629fdcefdae62ea28",
-   "source": "alphapedia_en"
+   "name": "0x9ca1a3eea74829aa5011c56386b226db472d0f4f",
+   "source": "alpha_board"
   }
  ],
- "skipped": [
-  {
-   "address": "0x9831791d257ff8616b706369112fcc03221d78c9",
-   "name": "Bnbmigos",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x5017c7c60c89477e5353d87617328315e09be923",
-   "name": "BNB Punks",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
