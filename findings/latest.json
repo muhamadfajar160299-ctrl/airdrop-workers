@@ -3,11 +3,30 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x9ca1a3eea74829aa5011c56386b226db472d0f4f",
+   "address": "0x5f5ba30dbb11293306c4766a69b317f73f3a14cc",
    "label": "unverified",
-   "name": "0x9ca1a3eea74829aa5011c56386b226db472d0f4f",
-   "source": "alpha_board"
+   "name": "0x5f5ba30dbb11293306c4766a69b317f73f3a14cc",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0x8b5e566ba7c01ca857dc0031d9f1dd17799ca13a",
+   "label": "unverified",
+   "name": "0x8b5e566ba7c01ca857dc0031d9f1dd17799ca13a",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xf3043bbf63fe1b160a5f59b1888020a623ec3e93",
+   "label": "unverified",
+   "name": "0xf3043bbf63fe1b160a5f59b1888020a623ec3e93",
+   "source": "alphapedia_en"
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0xa9037d3144ed2bd48a7f52967f15093a0354ba77",
+   "name": "BNBGirls",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
