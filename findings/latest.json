@@ -1,26 +1,6 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xeafa0ba72c19d24577310f37d709203ed94a3d77",
-   "label": "unverified",
-   "name": "0xeafa0ba72c19d24577310f37d709203ed94a3d77",
-   "source": "alphapedia_en"
-  }
- ],
- "skipped": [
-  {
-   "address": "0x0788d1651f504cdfc307f9bb320c2b65888701e4",
-   "name": "Kozmo Christmas",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xfce39873f6bfc2116ae8d0d2d37170ffaa86138f",
-   "name": "Kozmo Christmas",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "new_unverified": [],
+ "skipped": []
 }
