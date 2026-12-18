@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x031b9ed4a9bbc77ec1c04da0342d0dc44686e9cc",
+   "name": "OG Jesse",
+   "reason": "label kuning",
+   "source": "mintradar"
+  }
+ ]
 }
