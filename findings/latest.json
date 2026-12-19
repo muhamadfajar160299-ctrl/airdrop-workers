@@ -3,22 +3,16 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x189904b4c88048a47b43bc085fb7d25dfbc4c25e",
+   "address": "0x55d2a2617c384a32f8595e87d1ad4a29dcffa170",
    "label": "unverified",
-   "name": "0x189904b4c88048a47b43bc085fb7d25dfbc4c25e",
+   "name": "0x55d2a2617c384a32f8595e87d1ad4a29dcffa170",
    "source": "alphapedia_en"
   }
  ],
  "skipped": [
   {
-   "address": "0x2c5f91de9343bd659ac7f4b5b4985e0fe504975a",
-   "name": "FEED THE DEGEN",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x5cd0fb251b6c2717f060353bc99ef87a81a8f9cf",
-   "name": "ODD SOULS",
+   "address": "0x0a82bd271b384f6723cfb9e9098eba5892cf5656",
+   "name": "Agentic 404",
    "reason": "label merah",
    "source": "mintradar"
   }
