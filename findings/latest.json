@@ -3,18 +3,11 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x55d2a2617c384a32f8595e87d1ad4a29dcffa170",
+   "address": "0x74c34496e469dd83991ea46aebefc59cf0a296d5",
    "label": "unverified",
-   "name": "0x55d2a2617c384a32f8595e87d1ad4a29dcffa170",
+   "name": "0x74c34496e469dd83991ea46aebefc59cf0a296d5",
    "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0x0a82bd271b384f6723cfb9e9098eba5892cf5656",
-   "name": "Agentic 404",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
