@@ -2,12 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0xceb1874dfe2f65c6dbb1ecb8573c873af3fae59f",
-   "name": "MimiCrate",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
