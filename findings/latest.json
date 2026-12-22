@@ -3,42 +3,23 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x73f7311dd7dac98e5804e691a84fa76082247777",
+   "address": "0x688804b5b68fc2141f125ad2e092e42139917777",
    "label": "unverified",
-   "name": "0x73f7311dd7dac98e5804e691a84fa76082247777",
+   "name": "0x688804b5b68fc2141f125ad2e092e42139917777",
    "source": "alphapedia_en"
   },
   {
-   "address": "0xa3616b2ae0d8e9527bedaf4daee257abd02d8d70",
+   "address": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
    "label": "unverified",
-   "name": "0xa3616b2ae0d8e9527bedaf4daee257abd02d8d70",
+   "name": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
    "source": "alphapedia_en"
   },
   {
-   "address": "0xfd1b2f220f6b715488a0ec5bc6152e4b19ff3eab",
+   "address": "0xadd75ead820392b77fda17518b8cc6b87b977777",
    "label": "unverified",
-   "name": "0xfd1b2f220f6b715488a0ec5bc6152e4b19ff3eab",
+   "name": "0xadd75ead820392b77fda17518b8cc6b87b977777",
    "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0x7f96471dd447b0be9fe25bf8a94f5010c5e08888",
-   "name": "OnePiece Rights Medal",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x9ab33e53ccc7b5c40b8990181305d9054cf155e9",
-   "name": "Whaleshuihua",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x5f5dc6c2cf4bf18abba0ff4a61b03569c7c8d408",
-   "name": "Whales Paint",
-   "reason": "label kuning",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
