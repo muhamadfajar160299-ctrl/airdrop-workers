@@ -1,25 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x688804b5b68fc2141f125ad2e092e42139917777",
-   "label": "unverified",
-   "name": "0x688804b5b68fc2141f125ad2e092e42139917777",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
-   "label": "unverified",
-   "name": "0x6bbcaf6df66bf3d2103006f9cc97532b837e7777",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0xadd75ead820392b77fda17518b8cc6b87b977777",
-   "label": "unverified",
-   "name": "0xadd75ead820392b77fda17518b8cc6b87b977777",
-   "source": "alphapedia_en"
+   "address": "0xceb1874dfe2f65c6dbb1ecb8573c873af3fae59f",
+   "name": "MimiCrate",
+   "reason": "label merah",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
