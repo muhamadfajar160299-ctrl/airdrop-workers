@@ -1,6 +1,19 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
+ "new_unverified": [
+  {
+   "address": "0xc22e7e5b27098b9a72b2cd120343aa910a387777",
+   "label": "unverified",
+   "name": "0xc22e7e5b27098b9a72b2cd120343aa910a387777",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xe14a674976f353e5cd52f2c2243cffcb1e898bae",
+   "label": "unverified",
+   "name": "0xe14a674976f353e5cd52f2c2243cffcb1e898bae",
+   "source": "alphapedia_en"
+  }
+ ],
  "skipped": []
 }
