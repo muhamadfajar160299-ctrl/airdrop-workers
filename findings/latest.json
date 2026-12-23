@@ -3,17 +3,36 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xc22e7e5b27098b9a72b2cd120343aa910a387777",
+   "address": "0xa468e38f7cc6c92c5672b5b6c5f24e62b9078863",
    "label": "unverified",
-   "name": "0xc22e7e5b27098b9a72b2cd120343aa910a387777",
+   "name": "0xa468e38f7cc6c92c5672b5b6c5f24e62b9078863",
    "source": "alphapedia_en"
   },
   {
-   "address": "0xe14a674976f353e5cd52f2c2243cffcb1e898bae",
+   "address": "0xff41ba5e4cf2691539bfa9aef490a83d6ee63ace",
    "label": "unverified",
-   "name": "0xe14a674976f353e5cd52f2c2243cffcb1e898bae",
+   "name": "0xff41ba5e4cf2691539bfa9aef490a83d6ee63ace",
    "source": "alphapedia_en"
   }
  ],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x2230246469a62f18238375a58fa7d3f214f408f3",
+   "name": "BNB Yello Genesis",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x6d5434a27189432d66fb196f20681433f5b63cb6",
+   "name": "No Limit",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x7979c33aabc1ecd11ec858e2a6453b7af7637411",
+   "name": "Aerohood",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
