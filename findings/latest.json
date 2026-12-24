@@ -3,17 +3,29 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x5a4fa2b5d2bfe55a3aae369fdc9b75bdb8a1d133",
+   "address": "0x6208fcd8ea11b7976b884b5f7692f43caa3d0070",
    "label": "unverified",
-   "name": "0x5a4fa2b5d2bfe55a3aae369fdc9b75bdb8a1d133",
-   "source": "alpha_board"
+   "name": "0x6208fcd8ea11b7976b884b5f7692f43caa3d0070",
+   "source": "alphapedia_en"
   }
  ],
  "skipped": [
   {
-   "address": "0x80791fee792a2e507b24f6d119cab9bc2b485b44",
-   "name": "BIRC20 Inscription",
-   "reason": "label kuning",
+   "address": "0x33ef119f07b4283df108a43de9fd176c16b1b73d",
+   "name": "Capsaints",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x29f3ac87099d0e6273e3378b0912a93b7fa95176",
+   "name": "FOURHEAD",
+   "reason": "label merah",
+   "source": "mintradar"
+  },
+  {
+   "address": "0xaf34019d99d70b928bf155c1023b829bc1694d00",
+   "name": "Bitardio",
+   "reason": "label merah",
    "source": "mintradar"
   }
  ]
