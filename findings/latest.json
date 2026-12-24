@@ -3,24 +3,17 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x70a1fc34df0468451a48d8be5c1ebc6a03929084",
+   "address": "0x2620715a0a295b0af43c34fcb2cbc1ee4eabcfcd",
    "label": "unverified",
-   "name": "0x70a1fc34df0468451a48d8be5c1ebc6a03929084",
+   "name": "0x2620715a0a295b0af43c34fcb2cbc1ee4eabcfcd",
    "source": "alphapedia_en"
   },
   {
-   "address": "0xb5d35b552b6861dd9946fea1898462baa8783fb5",
+   "address": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
    "label": "unverified",
-   "name": "0xb5d35b552b6861dd9946fea1898462baa8783fb5",
-   "source": "agenticmint"
+   "name": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0x850a4050b93ba7b767908575c3d7e8eb43ac1148",
-   "name": "ROGUE-20",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
