@@ -3,22 +3,16 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x22696158fd0cf82cb83784764f64841ce81c87f2",
+   "address": "0x5a4fa2b5d2bfe55a3aae369fdc9b75bdb8a1d133",
    "label": "unverified",
-   "name": "0x22696158fd0cf82cb83784764f64841ce81c87f2",
-   "source": "alphapedia_en"
-  },
-  {
-   "address": "0x97d50dee3a6b2a35efe515d778985673dcf63784",
-   "label": "unverified",
-   "name": "0x97d50dee3a6b2a35efe515d778985673dcf63784",
+   "name": "0x5a4fa2b5d2bfe55a3aae369fdc9b75bdb8a1d133",
    "source": "alpha_board"
   }
  ],
  "skipped": [
   {
-   "address": "0xf77fb150caffe44ad402e293a8d5635711049f69",
-   "name": "Triforge Pass",
+   "address": "0x80791fee792a2e507b24f6d119cab9bc2b485b44",
+   "name": "BIRC20 Inscription",
    "reason": "label kuning",
    "source": "mintradar"
   }
