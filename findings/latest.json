@@ -2,12 +2,5 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": [
-  {
-   "address": "0x77cce940d1fe4808ab6cf8484d45d8b51139e7d6",
-   "name": "AIVY Robot",
-   "reason": "label merah",
-   "source": "alpha_board"
-  }
- ]
+ "skipped": []
 }
