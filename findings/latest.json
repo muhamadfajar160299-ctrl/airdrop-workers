@@ -1,32 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0x6208fcd8ea11b7976b884b5f7692f43caa3d0070",
-   "label": "unverified",
-   "name": "0x6208fcd8ea11b7976b884b5f7692f43caa3d0070",
-   "source": "alphapedia_en"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x33ef119f07b4283df108a43de9fd176c16b1b73d",
-   "name": "Capsaints",
+   "address": "0x77cce940d1fe4808ab6cf8484d45d8b51139e7d6",
+   "name": "AIVY Robot",
    "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x29f3ac87099d0e6273e3378b0912a93b7fa95176",
-   "name": "FOURHEAD",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0xaf34019d99d70b928bf155c1023b829bc1694d00",
-   "name": "Bitardio",
-   "reason": "label merah",
-   "source": "mintradar"
+   "source": "alpha_board"
   }
  ]
 }
