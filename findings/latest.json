@@ -1,19 +1,26 @@
 {
  "errors": [],
- "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_green": [
   {
-   "address": "0x27c10a88b16bc00c2d9c977942cc4ad07ebcf967",
-   "name": "AION20 Inscription",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x2f67de08f09da6bd450bec6654d1cf1719223efd",
-   "name": "Memex",
-   "reason": "label merah",
+   "address": "0x7c8fd0427ee828ac39ac84fd1bac3f8a15aa8604",
+   "label": "hijau",
+   "name": "Rab",
    "source": "mintradar"
   }
- ]
+ ],
+ "new_unverified": [
+  {
+   "address": "0xb1c5d6300ac106287e9322335139a6b6d622a34a",
+   "label": "unverified",
+   "name": "0xb1c5d6300ac106287e9322335139a6b6d622a34a",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xadbcbdb5235428a447339ad900e99cc6080ea936",
+   "label": "unverified",
+   "name": "0xadbcbdb5235428a447339ad900e99cc6080ea936",
+   "source": "alpha_board"
+  }
+ ],
+ "skipped": []
 }
