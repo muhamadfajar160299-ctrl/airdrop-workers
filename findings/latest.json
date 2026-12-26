@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": [
+ "new_unverified": [
   {
-   "address": "0x39df675a32a798f9e8300df89f02993a98ef7d7c",
-   "name": "Hexlion Genesis",
-   "reason": "label merah",
-   "source": "mintradar"
+   "address": "0x8ea38143e04923a2c27d7dd356d848efc0d05f35",
+   "label": "unverified",
+   "name": "0x8ea38143e04923a2c27d7dd356d848efc0d05f35",
+   "source": "alphapedia_en"
   }
- ]
+ ],
+ "skipped": []
 }
