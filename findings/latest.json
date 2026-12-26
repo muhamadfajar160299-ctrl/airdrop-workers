@@ -1,13 +1,13 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
+ "new_unverified": [],
+ "skipped": [
   {
-   "address": "0x8ea38143e04923a2c27d7dd356d848efc0d05f35",
-   "label": "unverified",
-   "name": "0x8ea38143e04923a2c27d7dd356d848efc0d05f35",
-   "source": "alphapedia_en"
+   "address": "0xbdcd8586fe5fd139115f9ad1a0d4d5d9c1b77091",
+   "name": "F0B90B",
+   "reason": "label merah",
+   "source": "mintradar"
   }
- ],
- "skipped": []
+ ]
 }
