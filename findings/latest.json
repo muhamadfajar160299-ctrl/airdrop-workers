@@ -1,18 +1,11 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60",
-   "label": "unverified",
-   "name": "0xc2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60",
-   "source": "alpha_board"
-  }
- ],
+ "new_unverified": [],
  "skipped": [
   {
-   "address": "0x5efbc9d709b85af727c89c61cb50a392102f779a",
-   "name": "MEGAZOMBIE/MZ",
+   "address": "0xcd272ad5c745630d15ed0a69403d9df5dd4bf454",
+   "name": "Time",
    "reason": "label merah",
    "source": "mintradar"
   }
