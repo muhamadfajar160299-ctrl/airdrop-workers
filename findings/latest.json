@@ -1,6 +1,32 @@
 {
  "errors": [],
  "new_green": [],
- "new_unverified": [],
- "skipped": []
+ "new_unverified": [
+  {
+   "address": "0x475dca8f0ff969bfc272b35eb512f3b36eb2f0c5",
+   "label": "unverified",
+   "name": "0x475dca8f0ff969bfc272b35eb512f3b36eb2f0c5",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xb46a7bb48bff60bff8438963726b0ac4c235f896",
+   "label": "unverified",
+   "name": "0xb46a7bb48bff60bff8438963726b0ac4c235f896",
+   "source": "alphapedia_en"
+  },
+  {
+   "address": "0xe1205e651b8b40e7a4cc432a021456a7363452ff",
+   "label": "unverified",
+   "name": "0xe1205e651b8b40e7a4cc432a021456a7363452ff",
+   "source": "alphapedia_en"
+  }
+ ],
+ "skipped": [
+  {
+   "address": "0x638fd14df3c6676394338046c845571cf83ad661",
+   "name": "Late",
+   "reason": "label merah",
+   "source": "mintradar"
+  }
+ ]
 }
