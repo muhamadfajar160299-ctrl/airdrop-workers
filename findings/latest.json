@@ -1,34 +1,6 @@
 {
- "errors": [
-  "alpha_board: curl exit 28: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received"
- ],
+ "errors": [],
  "new_green": [],
- "new_unverified": [
-  {
-   "address": "0xe150f80e440f6f3da564b8b0c1b7455f714dedaf",
-   "label": "unverified",
-   "name": "0xe150f80e440f6f3da564b8b0c1b7455f714dedaf",
-   "source": "alphapedia_en"
-  }
- ],
- "skipped": [
-  {
-   "address": "0xca520000c207c3def496edeb63f3d7805104d401",
-   "name": "CASHEEP",
-   "reason": "label kuning",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x4b66dfcb0a042be13245167a7938d10823dda40c",
-   "name": "Right",
-   "reason": "label merah",
-   "source": "mintradar"
-  },
-  {
-   "address": "0x660df7188f6d5a53297698f9f88f05e5e7be510a",
-   "name": "Flap Cards",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "new_unverified": [],
+ "skipped": []
 }
