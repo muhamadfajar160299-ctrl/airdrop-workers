@@ -1,13 +1,13 @@
 {
  "errors": [],
- "new_green": [],
- "new_unverified": [
+ "new_green": [
   {
-   "address": "0x68c3d2871945acc370e751ef67f654f8d80a0876",
-   "label": "unverified",
-   "name": "0x68c3d2871945acc370e751ef67f654f8d80a0876",
-   "source": "alpha_board"
+   "address": "0xb21dec158f76345e301255c6dfbcc970b9814c51",
+   "label": "hijau",
+   "name": "Lets Fucking Build",
+   "source": "mintradar"
   }
  ],
+ "new_unverified": [],
  "skipped": []
 }
