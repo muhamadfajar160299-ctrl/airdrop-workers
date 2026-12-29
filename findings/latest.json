@@ -1,13 +1,6 @@
 {
  "errors": [],
- "new_green": [
-  {
-   "address": "0xb21dec158f76345e301255c6dfbcc970b9814c51",
-   "label": "hijau",
-   "name": "Lets Fucking Build",
-   "source": "mintradar"
-  }
- ],
+ "new_green": [],
  "new_unverified": [],
  "skipped": []
 }
