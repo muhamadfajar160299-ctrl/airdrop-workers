@@ -2,5 +2,12 @@
  "errors": [],
  "new_green": [],
  "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0xf29bb5c9266e4bd829be23cc9878e241fb85dd71",
+   "name": "SYMPHONY Soundcheck",
+   "reason": "label kuning",
+   "source": "mintradar"
+  }
+ ]
 }
