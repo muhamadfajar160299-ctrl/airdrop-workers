@@ -1,19 +1,26 @@
 {
  "errors": [],
- "new_green": [
+ "new_green": [],
+ "new_unverified": [
   {
-   "address": "0xecc0d2be31da1e63ecc0d602efa7ca4b44869f5c",
-   "label": "hijau",
-   "name": "Paragraph Edition",
-   "source": "mintradar"
+   "address": "0xf4dc0539dedeb40be82d23cc258910333f7be71d",
+   "label": "unverified",
+   "name": "0xf4dc0539dedeb40be82d23cc258910333f7be71d",
+   "source": "alpha_board"
   },
   {
-   "address": "0x3475dc0f95ff30cc1d50499ad0229914cbc5d56c",
-   "label": "hijau",
-   "name": "OWL20 Inscription",
-   "source": "mintradar"
+   "address": "0xfa90608328a54ebea0af2d6dd298af0110ab12d6",
+   "label": "unverified",
+   "name": "0xfa90608328a54ebea0af2d6dd298af0110ab12d6",
+   "source": "alpha_board"
   }
  ],
- "new_unverified": [],
- "skipped": []
+ "skipped": [
+  {
+   "address": "0x640328dde414b1e95697ed7e2697ce7f80784f93",
+   "name": "BADGER20 Inscription",
+   "reason": "label kuning",
+   "source": "mintradar"
+  }
+ ]
 }
