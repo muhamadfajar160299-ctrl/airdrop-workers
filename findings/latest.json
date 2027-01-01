@@ -1,6 +1,19 @@
 {
  "errors": [],
- "new_green": [],
+ "new_green": [
+  {
+   "address": "0xecc0d2be31da1e63ecc0d602efa7ca4b44869f5c",
+   "label": "hijau",
+   "name": "Paragraph Edition",
+   "source": "mintradar"
+  },
+  {
+   "address": "0x3475dc0f95ff30cc1d50499ad0229914cbc5d56c",
+   "label": "hijau",
+   "name": "OWL20 Inscription",
+   "source": "mintradar"
+  }
+ ],
  "new_unverified": [],
  "skipped": []
 }
