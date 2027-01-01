@@ -3,23 +3,17 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0xf4dc0539dedeb40be82d23cc258910333f7be71d",
+   "address": "0x97543d08ac427e7b0e08c9f3a0c4aee8f6e391b4",
    "label": "unverified",
-   "name": "0xf4dc0539dedeb40be82d23cc258910333f7be71d",
-   "source": "alpha_board"
-  },
-  {
-   "address": "0xfa90608328a54ebea0af2d6dd298af0110ab12d6",
-   "label": "unverified",
-   "name": "0xfa90608328a54ebea0af2d6dd298af0110ab12d6",
+   "name": "0x97543d08ac427e7b0e08c9f3a0c4aee8f6e391b4",
    "source": "alpha_board"
   }
  ],
  "skipped": [
   {
-   "address": "0x640328dde414b1e95697ed7e2697ce7f80784f93",
-   "name": "BADGER20 Inscription",
-   "reason": "label kuning",
+   "address": "0x2ec00acac3ce6aad4c8529b9cd048dd0b14afc8f",
+   "name": "brooke agents",
+   "reason": "label merah",
    "source": "mintradar"
   }
  ]
