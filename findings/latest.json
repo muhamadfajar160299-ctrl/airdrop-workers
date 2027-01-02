@@ -3,18 +3,11 @@
  "new_green": [],
  "new_unverified": [
   {
-   "address": "0x97543d08ac427e7b0e08c9f3a0c4aee8f6e391b4",
+   "address": "0xe11e8ba01ecf27a34f0c0702e0e913bfc0f6d0ad",
    "label": "unverified",
-   "name": "0x97543d08ac427e7b0e08c9f3a0c4aee8f6e391b4",
-   "source": "alpha_board"
+   "name": "0xe11e8ba01ecf27a34f0c0702e0e913bfc0f6d0ad",
+   "source": "alphapedia_en"
   }
  ],
- "skipped": [
-  {
-   "address": "0x2ec00acac3ce6aad4c8529b9cd048dd0b14afc8f",
-   "name": "brooke agents",
-   "reason": "label merah",
-   "source": "mintradar"
-  }
- ]
+ "skipped": []
 }
